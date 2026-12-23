@@ -95,7 +95,7 @@ function verificarAcessoAdmin() {
 
   if (sessao.tipo !== 'admin' && sessao.email !== 'admin@odivelas.com') {
     alert('Acesso restrito ao Administrador.');
-    window.location.href = 'login.html';
+    window.location.href = 'cadastroLogin.html';
   }
 }
 
@@ -710,7 +710,7 @@ async function atualizarIndicadoresTopo() {
 
 function fazerLogoutAdmin() {
   localStorage.removeItem(DB_KEYS.USUARIO_LOGADO);
-  window.location.href = 'login.html';
+  window.location.href = 'cadastroLogin.html';
 }
 
 function abrirWhatsAppCliente(telefone, nomeCliente, data, hora, servico) {

@@ -86,7 +86,7 @@ function verificarSessao() {
 
   if (!sessao) {
     alert('Por favor, faça login para realizar um agendamento.');
-    window.location.href = 'login.html';
+    window.location.href = 'cadastroLogin.html';
     return;
   }
 
