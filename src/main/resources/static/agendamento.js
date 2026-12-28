@@ -15,7 +15,7 @@ let dataSelecionada = '';
 let horarioSelecionado = '';
 let usuarioLogado = null;
 
-const SEU_WHATSAPP_BARBEARIA = '5591991905836';
+const SEU_WHATSAPP_BARBEARIA = '5591984105019';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Não exige login para realizar um agendamento.

@@ -6,7 +6,7 @@
  * Duração de cada agendamento: 40 minutos
  */
 
-const NUMERO_BARBEARIA = '5591985793959';
+const NUMERO_BARBEARIA = '5591984105019';
 
 const DB_KEYS = {
   USUARIO_LOGADO: 'odivelas_usuario_logado',
